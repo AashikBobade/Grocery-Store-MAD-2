@@ -1,0 +1,20 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local settings and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Local application/runtime data
+instance/
+dump.rdb
+celerybeat-schedule*
+
+# Generated exports
+/categories.csv
+/products.csv

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Report</title>
+</head>
+<body>
+    <h1>Monthly Report</h1>
+    <p>Hello {{ report.username }},</p>
+    <p>This is your monthly report:</p>
+    <p>Total Quantity: {{ report.total_quantity }}</p>
+    <p>Total Price: {{ report.total_price }}</p>
+    <p>Purchased Items:</p>
+    <ul>
+        {% for item in report.purchased_items %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
